@@ -1,4 +1,3 @@
-# kilangi-homepage
 # Kilangi Jewellery – eCommerce Homepage
 A fully responsive **eCommerce homepage** built using **HTML, CSS, and JavaScript only**, based on the provided desktop and mobile design PDFs.
 This project focuses on **pixel-accurate layout matching**, clean code structure, responsive behavior, and subtle UI interactions suitable for a premium jewellery brand.
