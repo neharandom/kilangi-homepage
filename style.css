@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #111;
+}
+
+.top-bar {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+}
+
+.header nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+}
+
+.header input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 80px 60px;
+  gap: 40px;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.hero-text button {
+  padding: 12px 24px;
+  border: none;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 60px;
+  background: #f7f7f7;
+  font-size: 14px;
+}
+
+.bestsellers {
+  padding: 80px 80px;
+  text-align: center;
+}
+
+.tabs span {
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.tabs .active {
+  border-bottom: 2px solid #000;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin: 40px 0;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-card span {
+  text-decoration: line-through;
+  color: #999;
+  margin-left: 6px;
+}
+
+.center-btn {
+  padding: 12px 30px;
+  border: none;
+  background: #111;
+  color: #fff;
+}
+
+.gift {
+  background: #fafafa;
+  padding: 60px;
+  text-align: center;
+}
+
+.gift-buttons button {
+  margin: 10px;
+  padding: 12px 20px;
+}
+
+.new-arrivals {
+  padding: 80px;
+  text-align: center;
+}
+
+footer {
+  background: #111;
+  color: #fff;
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+footer a {
+  display: block;
+  margin: 6px 0;
+  color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    grid-template-columns: 1fr;
+  }
+}
+
